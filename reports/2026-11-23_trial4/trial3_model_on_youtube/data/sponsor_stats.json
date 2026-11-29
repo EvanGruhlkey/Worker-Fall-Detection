@@ -1,0 +1,40 @@
+{
+  "rule": {
+    "threshold": 0.995,
+    "debounce": 7,
+    "min_drop": 0.15
+  },
+  "seeds": 1,
+  "alert": {
+    "recall": 0.4,
+    "precision": 0.8571428571428571,
+    "f1": 0.5454545454545455,
+    "caught": 12,
+    "falls": 30,
+    "false_alerts": 1,
+    "late_alerts": 1,
+    "alerts": 14
+  },
+  "clip_accuracy": {
+    "accuracy": 0.36666666666666664,
+    "clips": 30,
+    "correct": 11
+  },
+  "window": {
+    "recall": 0.6386946386946387,
+    "precision": 0.9963636363636363,
+    "f1": 0.7784090909090908,
+    "accuracy": 0.9615194869264924,
+    "windows": 4054,
+    "fall_windows": 429,
+    "confusion": {
+      "tp": 274,
+      "fp": 1,
+      "fn": 155,
+      "tn": 3624
+    }
+  },
+  "auc": 0.9604411220962945,
+  "roc_source": "the Trial 3 model (models/fall_gru_trial3.pt)",
+  "non_fall_minutes": 13.23531452471062
+}

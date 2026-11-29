@@ -89,6 +89,35 @@ One, in the press conference faint: 7 seconds after the correct alert, on a man 
 
 ---
 
+### 4.5 Sponsor statistics
+
+The six statistics the sponsor asked for in every report. A fall detector makes decisions at two levels, so most are given at both:
+
+Scored on the Trial 3 model on 30 real falls found online (no normal clips). Alert rule: score of at least 0.995 held for 7 frames (0.58 s), fast-drop check 0.15.
+
+| Statistic | Per alert (what a supervisor sees) | Per window (the classifier's raw output) |
+|---|---|---|
+| **Recall**: of all real falls, how many were detected | **40.0%** (12 of 30 falls) | 63.9% (274 of 429 fall windows) |
+| **Precision**: of all fall alerts, how many were real falls | **85.7%** (12 of 14 alerts) | 99.6% (274 of 275 windows scored as falls) |
+| **Accuracy**: share of all predictions that were correct | **36.7% (11 of 30 clips)** | 96.2% (3,898 of 4,054 windows) |
+| **F1 score**: precision and recall in one number | **54.5%** | 77.8% |
+| **AUC**: how well the model separates falls from non-falls (1.0 is perfect) | n/a (one alert rule) | **0.960** |
+
+Per alert: 1 false alarms in 13.2 min of footage without a fall, plus 1 late alert(s) on the faller (counted against precision).
+
+How to read it:
+
+- **Per alert** is what a supervisor would see: a fall counts as found when the faller gets an alert from 0.5 s before the fall to 1.5 s after impact, and any other alert counts against precision. Accuracy needs correct "no fall" decisions, which exist only per clip: a clip counts as correct when every fall in it is caught and nothing else alerts (for a normal-work clip, no alert at all).
+- **Per window** is the classifier on its own, before the alert rule. Every 1/12 s it scores the last 2.5 s of each tracked person; a window counts as a fall when it holds more than half of the labeled fall. There are no alerts at this level, so precision here is per window, not per alarm.
+- **Per-window accuracy looks high because most windows show no fall.** 89% of these windows are not falls, so a model that never raised an alert would already score 89%. Recall, precision and F1 say more.
+- **ROC curve and AUC** (figure below) use the per-window scores at every possible threshold. An AUC of 0.5 is random guessing and 1.0 is perfect. The curve starts with a straight stretch because many windows, falls and non-falls alike, score essentially 1.0, so no threshold can separate them; the alert rule, which needs the score held for several frames in a row, removes many of those non-fall windows.
+
+![Figure S](charts/roc_curve.png)
+
+*Figure S. ROC curve of the fall classifier, scored per window. Right: the left edge zoomed in, where the alert threshold (orange dot) sits.*
+
+Recompute (a few minutes, nothing is retrained): `uv run --no-sync scripts/sponsor_stats.py`
+
 ## 5. Every clip
 
 Videos show skeletons and boxes for every tracked person, each person's fall score, the labeled fall (grey band on the timeline), and alerts (green banner: correct; red: false alarm). Paths are relative to this folder.

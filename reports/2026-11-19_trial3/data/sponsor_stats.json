@@ -1,0 +1,39 @@
+{
+  "rule": {
+    "threshold": 0.995,
+    "debounce": 7,
+    "min_drop": 0.15
+  },
+  "seeds": 3,
+  "alert": {
+    "recall": 0.746031746031746,
+    "precision": 0.7966101694915255,
+    "f1": 0.7704918032786886,
+    "caught": 31.333333333333332,
+    "falls": 42,
+    "false_alerts": 6.333333333333333,
+    "late_alerts": 1.6666666666666667,
+    "alerts": 39.33333333333333
+  },
+  "clip_accuracy": {
+    "accuracy": 0.8521739130434782,
+    "clips": 115
+  },
+  "window": {
+    "recall": 0.7553321145642901,
+    "precision": 0.8208609271523178,
+    "f1": 0.7867343700412567,
+    "accuracy": 0.9827393565786939,
+    "windows": 77865,
+    "fall_windows": 3282,
+    "confusion": {
+      "tp": 2479,
+      "fp": 541,
+      "fn": 803,
+      "tn": 74042
+    }
+  },
+  "auc": 0.978219385258372,
+  "roc_source": "all 3 training seeds",
+  "non_fall_minutes": 20.68888888888889
+}
