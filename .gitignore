@@ -1,14 +1,25 @@
-# Training videos are versioned (labels: data/labels/clips.csv)
+# Video clips are too large to version: keep them local. Labels
+# (data/labels/) and pose files are versioned, so training runs from git.
+data/input/
+# data/output/: only the pose files of the training sets
+# (data/output/<folder>/<clip>.json) and the test fixture 001.json are
+# versioned; rendered videos, GIFs and backend job outputs stay local.
+data/output/*
+!data/output/*/
+data/output/*/*
+!data/output/*/*.json
+!data/output/001.json
+data/output/*_temporal/
+data/output/amd_comparison/
+data/output/rig_batch_gpu_profiles/
 # External datasets are downloaded, not versioned (see DATA_SOURCES.md); their
-# label CSVs (data/labels/external_*.csv) and pose files (data/output/) are.
+# label CSVs (data/labels/external_*.csv) are.
 data/external/
 # Raw AI-generated clips before review (scripts/generate_videos_trial2.py);
 # reviewed clips are copied into data/input/
 data/generated/
 .venv/
 .venv-amd/
-data/output/amd_comparison/
-data/output/rig_batch_gpu_profiles/
 models/comparison/
 .DS_Store
 __pycache__/
