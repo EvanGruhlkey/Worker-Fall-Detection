@@ -2,38 +2,44 @@
   "target_fps": 12.0,
   "sheets": [
     "clips.csv",
-    "external_caucafall.csv"
+    "external_caucafall.csv",
+    "external_gym.csv"
   ],
   "videos": [
     {
       "name": "1xiFn4bLdT-6Alz7z0XDz_alligator",
       "group": "1xiFn4bLdT-6Alz7z0XDz_alligator",
       "source": "rig",
-      "pose_json": "../output/normal_rig_work/1xiFn4bLdT-6Alz7z0XDz_alligator.json"
+      "pose_json": "../output/normal_rig_work/1xiFn4bLdT-6Alz7z0XDz_alligator.json",
+      "batch": "trial1"
     },
     {
       "name": "29jB-BibMmaRAZBqZtNnU_alligator",
       "group": "29jB-BibMmaRAZBqZtNnU_alligator",
       "source": "rig",
-      "pose_json": "../output/normal_rig_work/29jB-BibMmaRAZBqZtNnU_alligator.json"
+      "pose_json": "../output/normal_rig_work/29jB-BibMmaRAZBqZtNnU_alligator.json",
+      "batch": "trial1"
     },
     {
       "name": "4CJH5B2NtzP8VwFzxMwO5_alligator",
       "group": "4CJH5B2NtzP8VwFzxMwO5_alligator",
       "source": "rig",
-      "pose_json": "../output/normal_rig_work/4CJH5B2NtzP8VwFzxMwO5_alligator.json"
+      "pose_json": "../output/normal_rig_work/4CJH5B2NtzP8VwFzxMwO5_alligator.json",
+      "batch": "trial1"
     },
     {
       "name": "EIlywKhfkRHTAlBqul_mf_alligator",
       "group": "EIlywKhfkRHTAlBqul_mf_alligator",
       "source": "rig",
-      "pose_json": "../output/normal_rig_work/EIlywKhfkRHTAlBqul_mf_alligator.json"
+      "pose_json": "../output/normal_rig_work/EIlywKhfkRHTAlBqul_mf_alligator.json",
+      "batch": "trial1"
     },
     {
       "name": "ILLOvByCSJmu2U4QL4R7q_output",
       "group": "drillfloor_720p",
       "source": "rig",
       "pose_json": "../output/rig_falls/ILLOvByCSJmu2U4QL4R7q_output.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           3.0,
@@ -48,25 +54,29 @@
       "name": "LXCUWr1Hjb3MEZVgdYPIh_alligator",
       "group": "LXCUWr1Hjb3MEZVgdYPIh_alligator",
       "source": "rig",
-      "pose_json": "../output/normal_rig_work/LXCUWr1Hjb3MEZVgdYPIh_alligator.json"
+      "pose_json": "../output/normal_rig_work/LXCUWr1Hjb3MEZVgdYPIh_alligator.json",
+      "batch": "trial1"
     },
     {
       "name": "MIPR_SGTQICev4mFBDU2c_alligator",
       "group": "MIPR_SGTQICev4mFBDU2c_alligator",
       "source": "rig",
-      "pose_json": "../output/normal_rig_work/MIPR_SGTQICev4mFBDU2c_alligator.json"
+      "pose_json": "../output/normal_rig_work/MIPR_SGTQICev4mFBDU2c_alligator.json",
+      "batch": "trial1"
     },
     {
       "name": "UyNpEpYTGgJkfrlSRc7Kd_alligator",
       "group": "UyNpEpYTGgJkfrlSRc7Kd_alligator",
       "source": "rig",
-      "pose_json": "../output/normal_rig_work/UyNpEpYTGgJkfrlSRc7Kd_alligator.json"
+      "pose_json": "../output/normal_rig_work/UyNpEpYTGgJkfrlSRc7Kd_alligator.json",
+      "batch": "trial1"
     },
     {
       "name": "YdQeOIiCjBFNpPjdTE641_output",
       "group": "drillfloor_720p",
       "source": "rig",
       "pose_json": "../output/rig_falls/YdQeOIiCjBFNpPjdTE641_output.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           6.72,
@@ -82,6 +92,7 @@
       "group": "drillfloor_720p",
       "source": "rig",
       "pose_json": "../output/rig_falls/_4RXOScjeGcGW1uLah2Cb_output.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           8.83,
@@ -97,6 +108,7 @@
       "group": "backward_fall_near_equipment",
       "source": "rig",
       "pose_json": "../output/rig_falls/backward_fall_near_equipment.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           9.75,
@@ -104,7 +116,7 @@
         ]
       ],
       "track_ids": [
-        1
+        3
       ]
     },
     {
@@ -112,6 +124,7 @@
       "group": "backward_slip_while_stepping_back",
       "source": "rig",
       "pose_json": "../output/rig_falls/backward_slip_while_stepping_back.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           10.0,
@@ -127,6 +140,7 @@
       "group": "cauca_s01",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s01_fall_backwards.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.4,
@@ -142,6 +156,7 @@
       "group": "cauca_s01",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s01_fall_forward.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           6.15,
@@ -157,6 +172,7 @@
       "group": "cauca_s01",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s01_fall_left.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           1.45,
@@ -172,6 +188,7 @@
       "group": "cauca_s01",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s01_fall_right.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           1.9,
@@ -187,6 +204,7 @@
       "group": "cauca_s01",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s01_fall_sitting.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           3.95,
@@ -194,44 +212,50 @@
         ]
       ],
       "track_ids": [
-        2
+        1
       ]
     },
     {
       "name": "cauca_s01_hop",
       "group": "cauca_s01",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s01_hop.json"
+      "pose_json": "../output/caucafall/cauca_s01_hop.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s01_kneel",
       "group": "cauca_s01",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s01_kneel.json"
+      "pose_json": "../output/caucafall/cauca_s01_kneel.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s01_pick_up_object",
       "group": "cauca_s01",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s01_pick_up_object.json"
+      "pose_json": "../output/caucafall/cauca_s01_pick_up_object.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s01_sit_down",
       "group": "cauca_s01",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s01_sit_down.json"
+      "pose_json": "../output/caucafall/cauca_s01_sit_down.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s01_walk",
       "group": "cauca_s01",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s01_walk.json"
+      "pose_json": "../output/caucafall/cauca_s01_walk.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s02_fall_backwards",
       "group": "cauca_s02",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s02_fall_backwards.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.65,
@@ -239,7 +263,8 @@
         ]
       ],
       "track_ids": [
-        1
+        1,
+        2
       ]
     },
     {
@@ -247,6 +272,7 @@
       "group": "cauca_s02",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s02_fall_forward.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           0.7,
@@ -262,6 +288,7 @@
       "group": "cauca_s02",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s02_fall_left.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           1.2,
@@ -277,6 +304,7 @@
       "group": "cauca_s02",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s02_fall_right.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           1.15,
@@ -284,8 +312,7 @@
         ]
       ],
       "track_ids": [
-        1,
-        3
+        1
       ]
     },
     {
@@ -293,6 +320,8 @@
       "group": "cauca_s02",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s02_fall_sitting.json",
+      "train": false,
+      "batch": "trial1",
       "falls_seconds": [
         [
           3.15,
@@ -307,37 +336,43 @@
       "name": "cauca_s02_hop",
       "group": "cauca_s02",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s02_hop.json"
+      "pose_json": "../output/caucafall/cauca_s02_hop.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s02_kneel",
       "group": "cauca_s02",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s02_kneel.json"
+      "pose_json": "../output/caucafall/cauca_s02_kneel.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s02_pick_up_object",
       "group": "cauca_s02",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s02_pick_up_object.json"
+      "pose_json": "../output/caucafall/cauca_s02_pick_up_object.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s02_sit_down",
       "group": "cauca_s02",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s02_sit_down.json"
+      "pose_json": "../output/caucafall/cauca_s02_sit_down.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s02_walk",
       "group": "cauca_s02",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s02_walk.json"
+      "pose_json": "../output/caucafall/cauca_s02_walk.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s03_fall_backwards",
       "group": "cauca_s03",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s03_fall_backwards.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.75,
@@ -345,9 +380,7 @@
         ]
       ],
       "track_ids": [
-        1,
-        6,
-        8
+        1
       ]
     },
     {
@@ -355,6 +388,8 @@
       "group": "cauca_s03",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s03_fall_forward.json",
+      "train": false,
+      "batch": "trial1",
       "falls_seconds": [
         [
           3.5,
@@ -362,9 +397,7 @@
         ]
       ],
       "track_ids": [
-        1,
-        7,
-        12
+        1
       ]
     },
     {
@@ -372,6 +405,7 @@
       "group": "cauca_s03",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s03_fall_left.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           4.7,
@@ -379,9 +413,7 @@
         ]
       ],
       "track_ids": [
-        1,
-        6,
-        7
+        1
       ]
     },
     {
@@ -389,6 +421,7 @@
       "group": "cauca_s03",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s03_fall_right.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.15,
@@ -404,6 +437,7 @@
       "group": "cauca_s03",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s03_fall_sitting.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.25,
@@ -411,45 +445,50 @@
         ]
       ],
       "track_ids": [
-        1,
-        2
+        1
       ]
     },
     {
       "name": "cauca_s03_hop",
       "group": "cauca_s03",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s03_hop.json"
+      "pose_json": "../output/caucafall/cauca_s03_hop.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s03_kneel",
       "group": "cauca_s03",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s03_kneel.json"
+      "pose_json": "../output/caucafall/cauca_s03_kneel.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s03_pick_up_object",
       "group": "cauca_s03",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s03_pick_up_object.json"
+      "pose_json": "../output/caucafall/cauca_s03_pick_up_object.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s03_sit_down",
       "group": "cauca_s03",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s03_sit_down.json"
+      "pose_json": "../output/caucafall/cauca_s03_sit_down.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s03_walk",
       "group": "cauca_s03",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s03_walk.json"
+      "pose_json": "../output/caucafall/cauca_s03_walk.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s04_fall_backwards",
       "group": "cauca_s04",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s04_fall_backwards.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           3.0,
@@ -465,6 +504,7 @@
       "group": "cauca_s04",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s04_fall_forward.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           0.65,
@@ -480,6 +520,7 @@
       "group": "cauca_s04",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s04_fall_left.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.35,
@@ -487,7 +528,8 @@
         ]
       ],
       "track_ids": [
-        1
+        1,
+        3
       ]
     },
     {
@@ -495,6 +537,7 @@
       "group": "cauca_s04",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s04_fall_right.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           1.85,
@@ -510,6 +553,7 @@
       "group": "cauca_s04",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s04_fall_sitting.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.65,
@@ -524,37 +568,43 @@
       "name": "cauca_s04_hop",
       "group": "cauca_s04",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s04_hop.json"
+      "pose_json": "../output/caucafall/cauca_s04_hop.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s04_kneel",
       "group": "cauca_s04",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s04_kneel.json"
+      "pose_json": "../output/caucafall/cauca_s04_kneel.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s04_pick_up_object",
       "group": "cauca_s04",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s04_pick_up_object.json"
+      "pose_json": "../output/caucafall/cauca_s04_pick_up_object.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s04_sit_down",
       "group": "cauca_s04",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s04_sit_down.json"
+      "pose_json": "../output/caucafall/cauca_s04_sit_down.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s04_walk",
       "group": "cauca_s04",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s04_walk.json"
+      "pose_json": "../output/caucafall/cauca_s04_walk.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s05_fall_backwards",
       "group": "cauca_s05",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s05_fall_backwards.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           1.5,
@@ -570,6 +620,7 @@
       "group": "cauca_s05",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s05_fall_forward.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.2,
@@ -577,8 +628,7 @@
         ]
       ],
       "track_ids": [
-        1,
-        7
+        2
       ]
     },
     {
@@ -586,6 +636,8 @@
       "group": "cauca_s05",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s05_fall_left.json",
+      "train": false,
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.5,
@@ -593,8 +645,7 @@
         ]
       ],
       "track_ids": [
-        1,
-        4
+        1
       ]
     },
     {
@@ -602,6 +653,7 @@
       "group": "cauca_s05",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s05_fall_right.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           3.05,
@@ -610,8 +662,7 @@
       ],
       "track_ids": [
         1,
-        3,
-        10
+        2
       ]
     },
     {
@@ -619,6 +670,8 @@
       "group": "cauca_s05",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s05_fall_sitting.json",
+      "train": false,
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.55,
@@ -633,37 +686,44 @@
       "name": "cauca_s05_hop",
       "group": "cauca_s05",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s05_hop.json"
+      "pose_json": "../output/caucafall/cauca_s05_hop.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s05_kneel",
       "group": "cauca_s05",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s05_kneel.json"
+      "pose_json": "../output/caucafall/cauca_s05_kneel.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s05_pick_up_object",
       "group": "cauca_s05",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s05_pick_up_object.json"
+      "pose_json": "../output/caucafall/cauca_s05_pick_up_object.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s05_sit_down",
       "group": "cauca_s05",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s05_sit_down.json"
+      "pose_json": "../output/caucafall/cauca_s05_sit_down.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s05_walk",
       "group": "cauca_s05",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s05_walk.json"
+      "pose_json": "../output/caucafall/cauca_s05_walk.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s06_fall_backwards",
       "group": "cauca_s06",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s06_fall_backwards.json",
+      "train": false,
+      "batch": "trial1",
       "falls_seconds": [
         [
           4.05,
@@ -671,10 +731,7 @@
         ]
       ],
       "track_ids": [
-        1,
-        2,
-        4,
-        10
+        1
       ]
     },
     {
@@ -682,6 +739,7 @@
       "group": "cauca_s06",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s06_fall_forward.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           3.35,
@@ -697,6 +755,7 @@
       "group": "cauca_s06",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s06_fall_left.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           1.75,
@@ -705,8 +764,7 @@
       ],
       "track_ids": [
         1,
-        3,
-        5
+        4
       ]
     },
     {
@@ -714,6 +772,7 @@
       "group": "cauca_s06",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s06_fall_right.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           3.25,
@@ -721,10 +780,7 @@
         ]
       ],
       "track_ids": [
-        1,
-        3,
-        6,
-        11
+        1
       ]
     },
     {
@@ -732,6 +788,8 @@
       "group": "cauca_s06",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s06_fall_sitting.json",
+      "train": false,
+      "batch": "trial1",
       "falls_seconds": [
         [
           4.25,
@@ -739,46 +797,51 @@
         ]
       ],
       "track_ids": [
-        1,
-        5,
-        9
+        1
       ]
     },
     {
       "name": "cauca_s06_hop",
       "group": "cauca_s06",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s06_hop.json"
+      "pose_json": "../output/caucafall/cauca_s06_hop.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s06_kneel",
       "group": "cauca_s06",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s06_kneel.json"
+      "pose_json": "../output/caucafall/cauca_s06_kneel.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s06_pick_up_object",
       "group": "cauca_s06",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s06_pick_up_object.json"
+      "pose_json": "../output/caucafall/cauca_s06_pick_up_object.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s06_sit_down",
       "group": "cauca_s06",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s06_sit_down.json"
+      "pose_json": "../output/caucafall/cauca_s06_sit_down.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s06_walk",
       "group": "cauca_s06",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s06_walk.json"
+      "pose_json": "../output/caucafall/cauca_s06_walk.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s07_fall_backwards",
       "group": "cauca_s07",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s07_fall_backwards.json",
+      "train": false,
+      "batch": "trial1",
       "falls_seconds": [
         [
           3.55,
@@ -794,6 +857,8 @@
       "group": "cauca_s07",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s07_fall_forward.json",
+      "train": false,
+      "batch": "trial1",
       "falls_seconds": [
         [
           1.35,
@@ -801,8 +866,7 @@
         ]
       ],
       "track_ids": [
-        1,
-        2
+        1
       ]
     },
     {
@@ -810,6 +874,7 @@
       "group": "cauca_s07",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s07_fall_left.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.85,
@@ -818,7 +883,7 @@
       ],
       "track_ids": [
         1,
-        6
+        4
       ]
     },
     {
@@ -826,6 +891,7 @@
       "group": "cauca_s07",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s07_fall_right.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           1.5,
@@ -841,6 +907,7 @@
       "group": "cauca_s07",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s07_fall_sitting.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.35,
@@ -848,45 +915,50 @@
         ]
       ],
       "track_ids": [
-        1,
-        3
+        1
       ]
     },
     {
       "name": "cauca_s07_hop",
       "group": "cauca_s07",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s07_hop.json"
+      "pose_json": "../output/caucafall/cauca_s07_hop.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s07_kneel",
       "group": "cauca_s07",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s07_kneel.json"
+      "pose_json": "../output/caucafall/cauca_s07_kneel.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s07_pick_up_object",
       "group": "cauca_s07",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s07_pick_up_object.json"
+      "pose_json": "../output/caucafall/cauca_s07_pick_up_object.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s07_sit_down",
       "group": "cauca_s07",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s07_sit_down.json"
+      "pose_json": "../output/caucafall/cauca_s07_sit_down.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s07_walk",
       "group": "cauca_s07",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s07_walk.json"
+      "pose_json": "../output/caucafall/cauca_s07_walk.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s08_fall_backwards",
       "group": "cauca_s08",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s08_fall_backwards.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.4,
@@ -894,9 +966,7 @@
         ]
       ],
       "track_ids": [
-        1,
-        3,
-        6
+        1
       ]
     },
     {
@@ -904,6 +974,7 @@
       "group": "cauca_s08",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s08_fall_forward.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           1.1,
@@ -912,7 +983,7 @@
       ],
       "track_ids": [
         1,
-        6
+        3
       ]
     },
     {
@@ -920,6 +991,7 @@
       "group": "cauca_s08",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s08_fall_left.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.05,
@@ -928,9 +1000,7 @@
       ],
       "track_ids": [
         1,
-        2,
-        5,
-        12
+        2
       ]
     },
     {
@@ -938,6 +1008,7 @@
       "group": "cauca_s08",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s08_fall_right.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.05,
@@ -945,10 +1016,7 @@
         ]
       ],
       "track_ids": [
-        1,
-        3,
-        6,
-        7
+        1
       ]
     },
     {
@@ -956,6 +1024,7 @@
       "group": "cauca_s08",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s08_fall_sitting.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           3.2,
@@ -970,37 +1039,43 @@
       "name": "cauca_s08_hop",
       "group": "cauca_s08",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s08_hop.json"
+      "pose_json": "../output/caucafall/cauca_s08_hop.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s08_kneel",
       "group": "cauca_s08",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s08_kneel.json"
+      "pose_json": "../output/caucafall/cauca_s08_kneel.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s08_pick_up_object",
       "group": "cauca_s08",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s08_pick_up_object.json"
+      "pose_json": "../output/caucafall/cauca_s08_pick_up_object.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s08_sit_down",
       "group": "cauca_s08",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s08_sit_down.json"
+      "pose_json": "../output/caucafall/cauca_s08_sit_down.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s08_walk",
       "group": "cauca_s08",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s08_walk.json"
+      "pose_json": "../output/caucafall/cauca_s08_walk.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s09_fall_backwards",
       "group": "cauca_s09",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s09_fall_backwards.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.05,
@@ -1008,11 +1083,7 @@
         ]
       ],
       "track_ids": [
-        1,
-        8,
-        18,
-        21,
-        24
+        1
       ]
     },
     {
@@ -1020,6 +1091,7 @@
       "group": "cauca_s09",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s09_fall_forward.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           1.85,
@@ -1035,6 +1107,7 @@
       "group": "cauca_s09",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s09_fall_left.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           1.85,
@@ -1051,6 +1124,7 @@
       "group": "cauca_s09",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s09_fall_right.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.05,
@@ -1058,8 +1132,7 @@
         ]
       ],
       "track_ids": [
-        1,
-        3
+        1
       ]
     },
     {
@@ -1067,6 +1140,8 @@
       "group": "cauca_s09",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s09_fall_sitting.json",
+      "train": false,
+      "batch": "trial1",
       "falls_seconds": [
         [
           4.15,
@@ -1074,46 +1149,51 @@
         ]
       ],
       "track_ids": [
-        1,
-        2,
-        5
+        1
       ]
     },
     {
       "name": "cauca_s09_hop",
       "group": "cauca_s09",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s09_hop.json"
+      "pose_json": "../output/caucafall/cauca_s09_hop.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s09_kneel",
       "group": "cauca_s09",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s09_kneel.json"
+      "pose_json": "../output/caucafall/cauca_s09_kneel.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s09_pick_up_object",
       "group": "cauca_s09",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s09_pick_up_object.json"
+      "pose_json": "../output/caucafall/cauca_s09_pick_up_object.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s09_sit_down",
       "group": "cauca_s09",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s09_sit_down.json"
+      "pose_json": "../output/caucafall/cauca_s09_sit_down.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s09_walk",
       "group": "cauca_s09",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s09_walk.json"
+      "pose_json": "../output/caucafall/cauca_s09_walk.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s10_fall_backwards",
       "group": "cauca_s10",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s10_fall_backwards.json",
+      "train": false,
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.6,
@@ -1121,9 +1201,7 @@
         ]
       ],
       "track_ids": [
-        1,
-        4,
-        8
+        1
       ]
     },
     {
@@ -1131,6 +1209,8 @@
       "group": "cauca_s10",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s10_fall_forward.json",
+      "train": false,
+      "batch": "trial1",
       "falls_seconds": [
         [
           1.45,
@@ -1139,8 +1219,7 @@
       ],
       "track_ids": [
         1,
-        8,
-        12
+        3
       ]
     },
     {
@@ -1148,6 +1227,8 @@
       "group": "cauca_s10",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s10_fall_left.json",
+      "train": false,
+      "batch": "trial1",
       "falls_seconds": [
         [
           1.5,
@@ -1163,6 +1244,7 @@
       "group": "cauca_s10",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s10_fall_right.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.85,
@@ -1170,9 +1252,7 @@
         ]
       ],
       "track_ids": [
-        1,
-        2,
-        3
+        1
       ]
     },
     {
@@ -1180,6 +1260,7 @@
       "group": "cauca_s10",
       "source": "caucafall",
       "pose_json": "../output/caucafall/cauca_s10_fall_sitting.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           3.0,
@@ -1188,52 +1269,57 @@
       ],
       "track_ids": [
         1,
-        4,
-        6,
-        11
+        19
       ]
     },
     {
       "name": "cauca_s10_hop",
       "group": "cauca_s10",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s10_hop.json"
+      "pose_json": "../output/caucafall/cauca_s10_hop.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s10_kneel",
       "group": "cauca_s10",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s10_kneel.json"
+      "pose_json": "../output/caucafall/cauca_s10_kneel.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s10_pick_up_object",
       "group": "cauca_s10",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s10_pick_up_object.json"
+      "pose_json": "../output/caucafall/cauca_s10_pick_up_object.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s10_sit_down",
       "group": "cauca_s10",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s10_sit_down.json"
+      "pose_json": "../output/caucafall/cauca_s10_sit_down.json",
+      "batch": "trial1"
     },
     {
       "name": "cauca_s10_walk",
       "group": "cauca_s10",
       "source": "caucafall",
-      "pose_json": "../output/caucafall/cauca_s10_walk.json"
+      "pose_json": "../output/caucafall/cauca_s10_walk.json",
+      "batch": "trial1"
     },
     {
       "name": "f40KfQHxg3C36Lj1rYwqk_alligator",
       "group": "f40KfQHxg3C36Lj1rYwqk_alligator",
       "source": "rig",
-      "pose_json": "../output/normal_rig_work/f40KfQHxg3C36Lj1rYwqk_alligator.json"
+      "pose_json": "../output/normal_rig_work/f40KfQHxg3C36Lj1rYwqk_alligator.json",
+      "batch": "trial1"
     },
     {
       "name": "fall_from_ladder",
       "group": "fall_from_ladder",
       "source": "rig",
       "pose_json": "../output/rig_falls/fall_from_ladder.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           7.5,
@@ -1241,18 +1327,19 @@
         ]
       ],
       "track_ids": [
-        1
+        4
       ]
     },
     {
-      "name": "fall_while_working_on_pipe",
-      "group": "fall_while_working_on_pipe",
+      "name": "fall_t2_01_slip_grating_backward_wet",
+      "group": "t3_main_deck_wet",
       "source": "rig",
-      "pose_json": "../output/rig_falls/fall_while_working_on_pipe.json",
+      "pose_json": "../output/rig_falls_t3/fall_t2_01_slip_grating_backward_wet.json",
+      "batch": "trial3",
       "falls_seconds": [
         [
-          7.75,
-          8.7
+          4.5,
+          5.0
         ]
       ],
       "track_ids": [
@@ -1260,14 +1347,47 @@
       ]
     },
     {
-      "name": "forward_fall_while_carrying_a_tool",
-      "group": "forward_fall_while_carrying_a_tool",
+      "name": "fall_t2_02_slip_oil_sideways",
+      "group": "t3_pump_skid_day",
       "source": "rig",
-      "pose_json": "../output/rig_falls/forward_fall_while_carrying_a_tool.json",
+      "pose_json": "../output/rig_falls_t3/fall_t2_02_slip_oil_sideways.json",
+      "batch": "trial3",
       "falls_seconds": [
         [
-          8.57,
-          9.25
+          4.58,
+          5.17
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "fall_t2_03_slip_hose_forward_night",
+      "group": "t3_pipe_rack_night",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_t3/fall_t2_03_slip_hose_forward_night.json",
+      "batch": "trial3",
+      "falls_seconds": [
+        [
+          3.33,
+          3.92
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "fall_t2_05_trip_cable_toward_camera",
+      "group": "t3_main_deck_day",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_t3/fall_t2_05_trip_cable_toward_camera.json",
+      "batch": "trial3",
+      "falls_seconds": [
+        [
+          4.83,
+          5.33
         ]
       ],
       "track_ids": [
@@ -1275,35 +1395,47 @@
       ]
     },
     {
-      "name": "forward_trip_while_walking",
-      "group": "forward_trip_while_walking",
+      "name": "fall_t2_06_trip_grating_edge_dawn",
+      "group": "t3_wellhead_bay_day",
       "source": "rig",
-      "pose_json": "../output/rig_falls/forward_trip_while_walking.json",
+      "pose_json": "../output/rig_falls_t3/fall_t2_06_trip_grating_edge_dawn.json",
+      "batch": "trial3",
       "falls_seconds": [
         [
-          5.25,
-          5.9
+          5.92,
+          6.42
         ]
       ],
       "track_ids": [
-        4
+        3
       ]
     },
     {
-      "name": "jrigd_ZgdOhh4j67tzGVU_alligator",
-      "group": "jrigd_ZgdOhh4j67tzGVU_alligator",
+      "name": "fall_t2_07_trip_pipe_sling_across",
+      "group": "t3_drill_floor_day",
       "source": "rig",
-      "pose_json": "../output/normal_rig_work/jrigd_ZgdOhh4j67tzGVU_alligator.json"
-    },
-    {
-      "name": "miller_group_fall_01_slip_wet_grating",
-      "group": "miller_group_fall_01_slip_wet_grating",
-      "source": "rig",
-      "pose_json": "../output/rig_falls/miller_group_fall_01_slip_wet_grating.json",
+      "pose_json": "../output/rig_falls_t3/fall_t2_07_trip_pipe_sling_across.json",
+      "batch": "trial3",
       "falls_seconds": [
         [
-          6.08,
-          6.42
+          3.33,
+          4.0
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "fall_t2_08_backward_valve_wheel_gives",
+      "group": "t3_wellhead_bay_day",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_t3/fall_t2_08_backward_valve_wheel_gives.json",
+      "batch": "trial3",
+      "falls_seconds": [
+        [
+          4.83,
+          5.33
         ]
       ],
       "track_ids": [
@@ -1311,10 +1443,559 @@
       ]
     },
     {
+      "name": "fall_t2_09_backward_pulling_hose_drizzle",
+      "group": "t3_main_deck_wet",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_t3/fall_t2_09_backward_pulling_hose_drizzle.json",
+      "batch": "trial3",
+      "falls_seconds": [
+        [
+          6.42,
+          6.75
+        ]
+      ],
+      "track_ids": [
+        1,
+        7
+      ]
+    },
+    {
+      "name": "fall_t2_10_backward_trip_toolbox_night",
+      "group": "t3_drill_floor_night",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_t3/fall_t2_10_backward_trip_toolbox_night.json",
+      "batch": "trial3",
+      "falls_seconds": [
+        [
+          4.75,
+          5.17
+        ]
+      ],
+      "track_ids": [
+        1,
+        12
+      ]
+    },
+    {
+      "name": "fall_t2_11_sudden_collapse_at_panel",
+      "group": "t3_pump_skid_day",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_t3/fall_t2_11_sudden_collapse_at_panel.json",
+      "batch": "trial3",
+      "falls_seconds": [
+        [
+          4.17,
+          4.75
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "fall_t2_12_knocked_by_swinging_pipe",
+      "group": "t3_pipe_rack_day",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_t3/fall_t2_12_knocked_by_swinging_pipe.json",
+      "batch": "trial3",
+      "falls_seconds": [
+        [
+          5.42,
+          6.0
+        ]
+      ],
+      "track_ids": [
+        3
+      ]
+    },
+    {
+      "name": "fall_t2_13_fall_behind_pump_partial",
+      "group": "t3_pump_skid_day",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_t3/fall_t2_13_fall_behind_pump_partial.json",
+      "batch": "trial3",
+      "falls_seconds": [
+        [
+          6.5,
+          7.0
+        ]
+      ],
+      "track_ids": [
+        19,
+        22
+      ]
+    },
+    {
+      "name": "fall_t2_15_fall_from_platform_night_rain",
+      "group": "t3_stair_ladder_night",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_t3/fall_t2_15_fall_from_platform_night_rain.json",
+      "batch": "trial3",
+      "falls_seconds": [
+        [
+          5.17,
+          5.83
+        ]
+      ],
+      "track_ids": [
+        1,
+        3
+      ]
+    },
+    {
+      "name": "fall_while_working_on_pipe",
+      "group": "fall_while_working_on_pipe",
+      "source": "rig",
+      "pose_json": "../output/rig_falls/fall_while_working_on_pipe.json",
+      "batch": "trial1",
+      "falls_seconds": [
+        [
+          7.75,
+          8.7
+        ]
+      ],
+      "track_ids": [
+        2
+      ]
+    },
+    {
+      "name": "forward_fall_while_carrying_a_tool",
+      "group": "forward_fall_while_carrying_a_tool",
+      "source": "rig",
+      "pose_json": "../output/rig_falls/forward_fall_while_carrying_a_tool.json",
+      "batch": "trial1",
+      "falls_seconds": [
+        [
+          8.57,
+          9.25
+        ]
+      ],
+      "track_ids": [
+        5
+      ]
+    },
+    {
+      "name": "forward_trip_while_walking",
+      "group": "forward_trip_while_walking",
+      "source": "rig",
+      "pose_json": "../output/rig_falls/forward_trip_while_walking.json",
+      "batch": "trial1",
+      "falls_seconds": [
+        [
+          5.25,
+          5.9
+        ]
+      ],
+      "track_ids": [
+        6
+      ]
+    },
+    {
+      "name": "gym_IMG_0070",
+      "group": "gym_session1",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_0070.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          4.75,
+          5.25
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "gym_IMG_0071",
+      "group": "gym_session1",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_0071.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          4.3,
+          4.8
+        ]
+      ],
+      "track_ids": [
+        2,
+        5,
+        6
+      ]
+    },
+    {
+      "name": "gym_IMG_0072",
+      "group": "gym_session1",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_0072.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          2.85,
+          3.3
+        ]
+      ],
+      "track_ids": [
+        2,
+        3
+      ]
+    },
+    {
+      "name": "gym_IMG_0073",
+      "group": "gym_session1",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_0073.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          12.35,
+          12.75
+        ]
+      ],
+      "track_ids": [
+        2,
+        26,
+        30,
+        36,
+        39
+      ]
+    },
+    {
+      "name": "gym_IMG_0074",
+      "group": "gym_session1",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_0074.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          6.65,
+          7.1
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "gym_IMG_0075",
+      "group": "gym_session1",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_0075.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          2.3,
+          2.9
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "gym_IMG_0076",
+      "group": "gym_session1",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_0076.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          2.05,
+          2.4
+        ]
+      ],
+      "track_ids": [
+        10,
+        13,
+        27,
+        34
+      ]
+    },
+    {
+      "name": "gym_IMG_0077",
+      "group": "gym_session1",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_0077.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          3.45,
+          3.8
+        ]
+      ],
+      "track_ids": [
+        1,
+        17,
+        20
+      ]
+    },
+    {
+      "name": "gym_IMG_0078",
+      "group": "gym_session1",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_0078.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          1.5,
+          1.95
+        ],
+        [
+          1.75,
+          2.15
+        ]
+      ],
+      "track_ids": [
+        1,
+        2,
+        7
+      ]
+    },
+    {
+      "name": "gym_IMG_0079",
+      "group": "gym_session1",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_0079.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          0.15,
+          0.65
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "gym_IMG_0080",
+      "group": "gym_session1",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_0080.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          3.4,
+          3.75
+        ]
+      ],
+      "track_ids": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "gym_IMG_0081",
+      "group": "gym_session1",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_0081.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          1.1,
+          1.45
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "gym_IMG_0082",
+      "group": "gym_session1",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_0082.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          0.8,
+          1.25
+        ]
+      ],
+      "track_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "gym_IMG_3977",
+      "group": "gym_session2",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_3977.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          1.1,
+          1.65
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "gym_IMG_3978",
+      "group": "gym_session2",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_3978.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          3.75,
+          4.2
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "gym_IMG_3979",
+      "group": "gym_session2",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_3979.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          0.55,
+          0.95
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "gym_IMG_3980",
+      "group": "gym_session2",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_3980.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          9.0,
+          9.4
+        ]
+      ],
+      "track_ids": [
+        2
+      ]
+    },
+    {
+      "name": "gym_IMG_3981",
+      "group": "gym_session2",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_3981.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          4.15,
+          4.55
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "gym_IMG_3982",
+      "group": "gym_session2",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_3982.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          0.85,
+          1.2
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "gym_IMG_3983",
+      "group": "gym_session2",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_3983.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          0.55,
+          0.95
+        ],
+        [
+          0.6,
+          1.0
+        ]
+      ],
+      "track_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "gym_IMG_3984",
+      "group": "gym_session2",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_3984.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          6.3,
+          6.85
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "gym_IMG_3987",
+      "group": "gym_session2",
+      "source": "gym",
+      "pose_json": "../output/man_made_fall_videos/IMG_3987.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          1.6,
+          2.05
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "jrigd_ZgdOhh4j67tzGVU_alligator",
+      "group": "jrigd_ZgdOhh4j67tzGVU_alligator",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work/jrigd_ZgdOhh4j67tzGVU_alligator.json",
+      "batch": "trial1"
+    },
+    {
+      "name": "miller_group_fall_01_slip_wet_grating",
+      "group": "miller_group_fall_01_slip_wet_grating",
+      "source": "rig",
+      "pose_json": "../output/rig_falls/miller_group_fall_01_slip_wet_grating.json",
+      "batch": "trial1",
+      "falls_seconds": [
+        [
+          6.08,
+          6.42
+        ]
+      ],
+      "track_ids": [
+        3
+      ]
+    },
+    {
       "name": "miller_group_fall_02_trip_over_hose",
       "group": "miller_group_fall_02_trip_over_hose",
       "source": "rig",
       "pose_json": "../output/rig_falls/miller_group_fall_02_trip_over_hose.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           4.17,
@@ -1330,6 +2011,7 @@
       "group": "miller_group_fall_03_slip_oily_patch_drizzle",
       "source": "rig",
       "pose_json": "../output/rig_falls/miller_group_fall_03_slip_oily_patch_drizzle.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           3.4,
@@ -1337,7 +2019,7 @@
         ]
       ],
       "track_ids": [
-        1
+        2
       ]
     },
     {
@@ -1345,6 +2027,7 @@
       "group": "miller_group_fall_04_ladder_fall_pipe_rack",
       "source": "rig",
       "pose_json": "../output/rig_falls/miller_group_fall_04_ladder_fall_pipe_rack.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           7.0,
@@ -1352,7 +2035,7 @@
         ]
       ],
       "track_ids": [
-        11
+        2
       ]
     },
     {
@@ -1360,6 +2043,7 @@
       "group": "miller_group_fall_05_stair_misstep_night",
       "source": "rig",
       "pose_json": "../output/rig_falls/miller_group_fall_05_stair_misstep_night.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           5.75,
@@ -1375,6 +2059,7 @@
       "group": "miller_group_fall_08_fall_from_low_platform",
       "source": "rig",
       "pose_json": "../output/rig_falls/miller_group_fall_08_fall_from_low_platform.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           4.67,
@@ -1382,7 +2067,7 @@
         ]
       ],
       "track_ids": [
-        3
+        2
       ]
     },
     {
@@ -1390,6 +2075,7 @@
       "group": "miller_group_fall_10_slip_carrying_toolbox_night_rain",
       "source": "rig",
       "pose_json": "../output/rig_falls/miller_group_fall_10_slip_carrying_toolbox_night_rain.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           4.17,
@@ -1397,14 +2083,650 @@
         ]
       ],
       "track_ids": [
+        1,
         2
       ]
+    },
+    {
+      "name": "miller_night_fall_01_nv_slip_wet_grating",
+      "group": "night_01_nv_slip_wet_grating",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_night/miller_night_fall_01_nv_slip_wet_grating.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          5.4,
+          6.05
+        ]
+      ],
+      "track_ids": [
+        2
+      ]
+    },
+    {
+      "name": "miller_night_fall_02_nv_trip_over_hose",
+      "group": "night_02_nv_trip_over_hose",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_night/miller_night_fall_02_nv_trip_over_hose.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          4.25,
+          4.85
+        ]
+      ],
+      "track_ids": [
+        2
+      ]
+    },
+    {
+      "name": "miller_night_fall_05_nv_stumble_carrying_pipe",
+      "group": "night_05_nv_stumble_carrying_pipe",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_night/miller_night_fall_05_nv_stumble_carrying_pipe.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          4.9,
+          5.4
+        ]
+      ],
+      "track_ids": [
+        1,
+        27
+      ]
+    },
+    {
+      "name": "miller_night_fall_06_oh_slip_oily_patch",
+      "group": "night_06_oh_slip_oily_patch",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_night/miller_night_fall_06_oh_slip_oily_patch.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          4.0,
+          4.5
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "miller_night_fall_07_oh_trip_over_flange",
+      "group": "night_07_oh_trip_over_flange",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_night/miller_night_fall_07_oh_trip_over_flange.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          4.05,
+          4.5
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "miller_night_fall_08_oh_fall_from_low_platform",
+      "group": "night_08_oh_fall_from_low_platform",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_night/miller_night_fall_08_oh_fall_from_low_platform.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          4.95,
+          5.5
+        ]
+      ],
+      "track_ids": [
+        4,
+        6
+      ]
+    },
+    {
+      "name": "miller_night_fall_09_oh_slip_stepping_off_ladder",
+      "group": "night_09_oh_slip_stepping_off_ladder",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_night/miller_night_fall_09_oh_slip_stepping_off_ladder.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          5.1,
+          5.6
+        ]
+      ],
+      "track_ids": [
+        3
+      ]
+    },
+    {
+      "name": "miller_night_fall_10_oh_slip_carrying_toolbox_alone",
+      "group": "night_10_oh_slip_carrying_toolbox_alone",
+      "source": "rig",
+      "pose_json": "../output/rig_falls_night/miller_night_fall_10_oh_slip_carrying_toolbox_alone.json",
+      "batch": "trial2",
+      "falls_seconds": [
+        [
+          4.4,
+          4.85
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "normal_t2_16_lie_under_pipe_rack",
+      "group": "t3_pipe_rack_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_16_lie_under_pipe_rack.json",
+      "batch": "trial3",
+      "action": "lying"
+    },
+    {
+      "name": "normal_t2_18_lie_on_side_drain_valve",
+      "group": "t3_wellhead_bay_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_18_lie_on_side_drain_valve.json",
+      "batch": "trial3",
+      "action": "lying"
+    },
+    {
+      "name": "normal_t2_19_get_down_and_slide_under",
+      "group": "t3_main_deck_wet",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_19_get_down_and_slide_under.json",
+      "batch": "trial3",
+      "action": "lying"
+    },
+    {
+      "name": "normal_t2_20_slide_out_and_stand",
+      "group": "t3_pump_skid_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_20_slide_out_and_stand.json",
+      "batch": "trial3",
+      "action": "lying"
+    },
+    {
+      "name": "normal_t2_21_lie_prone_flashlight",
+      "group": "t3_drill_floor_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_21_lie_prone_flashlight.json",
+      "batch": "trial3",
+      "action": "lying"
+    },
+    {
+      "name": "normal_t2_22_kneel_one_knee_valve",
+      "group": "t3_wellhead_bay_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_22_kneel_one_knee_valve.json",
+      "batch": "trial3",
+      "action": "kneeling"
+    },
+    {
+      "name": "normal_t2_23_kneel_both_knees_flange",
+      "group": "t3_main_deck_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_23_kneel_both_knees_flange.json",
+      "batch": "trial3",
+      "action": "kneeling"
+    },
+    {
+      "name": "normal_t2_25_kneel_check_gauge_rain",
+      "group": "t3_pump_skid_night",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_25_kneel_check_gauge_rain.json",
+      "batch": "trial3",
+      "action": "kneeling"
+    },
+    {
+      "name": "normal_t2_27_kneel_sit_back_on_heels",
+      "group": "t3_drill_floor_wet",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_27_kneel_sit_back_on_heels.json",
+      "batch": "trial3",
+      "action": "kneeling"
+    },
+    {
+      "name": "normal_t2_28_crouch_pump_gauge",
+      "group": "t3_pump_skid_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_28_crouch_pump_gauge.json",
+      "batch": "trial3",
+      "action": "crouching"
+    },
+    {
+      "name": "normal_t2_29_squat_pick_up_tools",
+      "group": "t3_main_deck_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_29_squat_pick_up_tools.json",
+      "batch": "trial3",
+      "action": "crouching"
+    },
+    {
+      "name": "normal_t2_30_crouch_walk_under_low_pipe",
+      "group": "t3_pipe_rack_wet",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_30_crouch_walk_under_low_pipe.json",
+      "batch": "trial3",
+      "action": "crouching"
+    },
+    {
+      "name": "normal_t2_31_crouch_group_talk_night",
+      "group": "t3_wellhead_bay_night",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_31_crouch_group_talk_night.json",
+      "batch": "trial3",
+      "action": "crouching"
+    },
+    {
+      "name": "normal_t2_32_deep_squat_bucket",
+      "group": "t3_drill_floor_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_32_deep_squat_bucket.json",
+      "batch": "trial3",
+      "action": "crouching"
+    },
+    {
+      "name": "normal_t2_33_fast_drop_to_knee",
+      "group": "t3_main_deck_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_33_fast_drop_to_knee.json",
+      "batch": "trial3",
+      "action": "fast_getdown"
+    },
+    {
+      "name": "normal_t2_34_fast_sit_on_toolbox",
+      "group": "t3_pump_skid_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_34_fast_sit_on_toolbox.json",
+      "batch": "trial3",
+      "action": "fast_getdown"
+    },
+    {
+      "name": "normal_t2_35_duck_fast_swinging_load",
+      "group": "t3_pipe_rack_wet",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_35_duck_fast_swinging_load.json",
+      "batch": "trial3",
+      "action": "fast_getdown"
+    },
+    {
+      "name": "normal_t2_36_quick_down_to_look_under",
+      "group": "t3_wellhead_bay_night",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_36_quick_down_to_look_under.json",
+      "batch": "trial3",
+      "action": "fast_getdown"
+    },
+    {
+      "name": "normal_t2_37_jump_down_squat_landing",
+      "group": "t3_stair_ladder_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_37_jump_down_squat_landing.json",
+      "batch": "trial3",
+      "action": "fast_getdown"
+    },
+    {
+      "name": "normal_t2_39_sit_on_stairs",
+      "group": "t3_stair_ladder_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_39_sit_on_stairs.json",
+      "batch": "trial3",
+      "action": "sitting"
+    },
+    {
+      "name": "normal_t2_40_sit_then_lie_back_rest",
+      "group": "t3_pump_skid_wet",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_40_sit_then_lie_back_rest.json",
+      "batch": "trial3",
+      "action": "sitting"
+    },
+    {
+      "name": "normal_t2_41_slip_catch_handrail",
+      "group": "t3_stair_ladder_wet",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_41_slip_catch_handrail.json",
+      "batch": "trial3",
+      "action": "near_miss"
+    },
+    {
+      "name": "normal_t2_42_trip_and_recover",
+      "group": "t3_main_deck_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_42_trip_and_recover.json",
+      "batch": "trial3",
+      "action": "near_miss"
+    },
+    {
+      "name": "normal_t2_43_slip_coworker_catches_arm",
+      "group": "t3_wellhead_bay_night",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_43_slip_coworker_catches_arm.json",
+      "batch": "trial3",
+      "action": "near_miss"
+    },
+    {
+      "name": "normal_t2_44_stumble_hand_on_pipe",
+      "group": "t3_pipe_rack_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_44_stumble_hand_on_pipe.json",
+      "batch": "trial3",
+      "action": "near_miss"
+    },
+    {
+      "name": "normal_t2_45_climb_down_ladder",
+      "group": "t3_stair_ladder_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_45_climb_down_ladder.json",
+      "batch": "trial3",
+      "action": "climbing"
+    },
+    {
+      "name": "normal_t2_46_walk_down_stairs_group",
+      "group": "t3_stair_ladder_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_46_walk_down_stairs_group.json",
+      "batch": "trial3",
+      "action": "climbing"
+    },
+    {
+      "name": "normal_t2_47_step_down_off_platform",
+      "group": "t3_drill_floor_wet",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_47_step_down_off_platform.json",
+      "batch": "trial3",
+      "action": "climbing"
+    },
+    {
+      "name": "normal_t2_48_walk_carry_group",
+      "group": "t3_main_deck_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_48_walk_carry_group.json",
+      "batch": "trial3",
+      "action": "ordinary"
+    },
+    {
+      "name": "normal_t2_49_turn_valve_wheel",
+      "group": "t3_wellhead_bay_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_49_turn_valve_wheel.json",
+      "batch": "trial3",
+      "action": "ordinary"
+    },
+    {
+      "name": "normal_t2_51_carry_hose_bottom_edge",
+      "group": "t3_main_deck_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_51_carry_hose_bottom_edge.json",
+      "batch": "trial3",
+      "action": "frame_edge"
+    },
+    {
+      "name": "normal_t2_52_carry_pipe_out_side_edge",
+      "group": "t3_pipe_rack_night",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_52_carry_pipe_out_side_edge.json",
+      "batch": "trial3",
+      "action": "frame_edge"
+    },
+    {
+      "name": "normal_t2_53_crouch_at_frame_edge",
+      "group": "t3_pump_skid_wet",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_53_crouch_at_frame_edge.json",
+      "batch": "trial3",
+      "action": "frame_edge"
+    },
+    {
+      "name": "normal_t2_54_quick_crouch_at_toolbox",
+      "group": "t3_drill_floor_night",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_54_quick_crouch_at_toolbox.json",
+      "batch": "trial3",
+      "action": "fast_getdown"
+    },
+    {
+      "name": "normal_t2_55_fast_kneel_at_hatch",
+      "group": "t3_main_deck_wet",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_55_fast_kneel_at_hatch.json",
+      "batch": "trial3",
+      "action": "fast_getdown"
+    },
+    {
+      "name": "normal_t2_56_quick_squat_grab_radio",
+      "group": "t3_wellhead_bay_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_56_quick_squat_grab_radio.json",
+      "batch": "trial3",
+      "action": "fast_getdown"
+    },
+    {
+      "name": "normal_t2_57_fast_kneel_at_pipes_pair",
+      "group": "t3_pipe_rack_night",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_57_fast_kneel_at_pipes_pair.json",
+      "batch": "trial3",
+      "action": "fast_getdown"
+    },
+    {
+      "name": "normal_t2_58_drop_to_hands_knees_leak",
+      "group": "t3_pump_skid_wet",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_58_drop_to_hands_knees_leak.json",
+      "batch": "trial3",
+      "action": "fast_getdown"
+    },
+    {
+      "name": "normal_t2_59_bend_into_hatch",
+      "group": "t3_main_deck_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_59_bend_into_hatch.json",
+      "batch": "trial3",
+      "action": "bending"
+    },
+    {
+      "name": "normal_t2_60_lift_heavy_bag",
+      "group": "t3_drill_floor_day",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_60_lift_heavy_bag.json",
+      "batch": "trial3",
+      "action": "bending"
+    },
+    {
+      "name": "normal_t2_61_crawl_under_low_pipe",
+      "group": "t3_pipe_rack_wet",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_61_crawl_under_low_pipe.json",
+      "batch": "trial3",
+      "action": "lying"
+    },
+    {
+      "name": "normal_t2_62_get_up_fast_from_lying",
+      "group": "t3_wellhead_bay_night",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_62_get_up_fast_from_lying.json",
+      "batch": "trial3",
+      "action": "lying"
+    },
+    {
+      "name": "normal_t2_65_crouch_hidden_behind_pump",
+      "group": "t3_pump_skid_night",
+      "source": "rig",
+      "pose_json": "../output/normal_rig_work_t3/normal_t2_65_crouch_hidden_behind_pump.json",
+      "batch": "trial3",
+      "action": "crowd"
+    },
+    {
+      "name": "normal_work_1p_1",
+      "group": "evan_1p",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_1p_1.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_1p_2",
+      "group": "evan_1p",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_1p_2.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_1p_4",
+      "group": "evan_1p",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_1p_4.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_1p_5",
+      "group": "evan_1p",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_1p_5.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_2p_1",
+      "group": "evan_2p",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_2p_1.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_2p_2",
+      "group": "evan_2p",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_2p_2.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_2p_3",
+      "group": "evan_2p",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_2p_3.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_2p_4",
+      "group": "evan_2p",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_2p_4.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_2p_5",
+      "group": "evan_2p",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_2p_5.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_2p_6",
+      "group": "evan_2p",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_2p_6.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_3p_1",
+      "group": "evan_3p_a",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_3p_1.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_3p_10",
+      "group": "evan_3p_b",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_3p_10.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_3p_2",
+      "group": "evan_3p_a",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_3p_2.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_3p_3",
+      "group": "evan_3p_a",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_3p_3.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_3p_4",
+      "group": "evan_3p_a",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_3p_4.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_3p_6",
+      "group": "evan_3p_b",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_3p_6.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_3p_7",
+      "group": "evan_3p_b",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_3p_7.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_3p_8",
+      "group": "evan_3p_b",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_3p_8.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_3p_9",
+      "group": "evan_3p_b",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_3p_9.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
+    },
+    {
+      "name": "normal_work_4p_1",
+      "group": "evan_3p_b",
+      "source": "rig",
+      "pose_json": "../output/trial3_normal_rig_work_evan/normal_work_4p_1.json",
+      "batch": "trial3",
+      "action": "kneel_then_lie"
     },
     {
       "name": "oO8L7gEH7O6hbAxYdXVHD_output",
       "group": "drillfloor_720p",
       "source": "rig",
       "pose_json": "../output/rig_falls/oO8L7gEH7O6hbAxYdXVHD_output.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           2.1,
@@ -1420,6 +2742,7 @@
       "group": "slip_behind_person",
       "source": "rig",
       "pose_json": "../output/rig_falls/slip_behind_person.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           7.25,
@@ -1427,7 +2750,8 @@
         ]
       ],
       "track_ids": [
-        4
+        45,
+        53
       ]
     },
     {
@@ -1435,6 +2759,7 @@
       "group": "slip_between_coworkers",
       "source": "rig",
       "pose_json": "../output/rig_falls/slip_between_coworkers.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           6.85,
@@ -1450,6 +2775,7 @@
       "group": "slip_in_the_open",
       "source": "rig",
       "pose_json": "../output/rig_falls/slip_in_the_open.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           6.3,
@@ -1465,6 +2791,7 @@
       "group": "sudden_collapse",
       "source": "rig",
       "pose_json": "../output/rig_falls/sudden_collapse.json",
+      "batch": "trial1",
       "falls_seconds": [
         [
           6.25,
@@ -1479,7 +2806,8 @@
       "name": "yQ3kWNc-Qe3EgqRaNso6l_alligator",
       "group": "yQ3kWNc-Qe3EgqRaNso6l_alligator",
       "source": "rig",
-      "pose_json": "../output/normal_rig_work/yQ3kWNc-Qe3EgqRaNso6l_alligator.json"
+      "pose_json": "../output/normal_rig_work/yQ3kWNc-Qe3EgqRaNso6l_alligator.json",
+      "batch": "trial1"
     }
   ]
 }

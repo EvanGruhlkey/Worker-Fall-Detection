@@ -1,0 +1,379 @@
+{
+  "target_fps": 12.0,
+  "sheets": [
+    "validation.csv"
+  ],
+  "videos": [
+    {
+      "name": "val_individual_faint",
+      "group": "val_individual_faint",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/Individual - Faint.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          4.6,
+          5.45
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "val_individual_maintenance",
+      "group": "val_individual_maintenance",
+      "source": "rig",
+      "pose_json": "../output/validation_set_normal_work/Individual - Maintenance.json",
+      "batch": "validation",
+      "action": "maintenance"
+    },
+    {
+      "name": "val_individual_misstep",
+      "group": "val_individual_misstep",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/Individual - Misstep.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          4.85,
+          5.8
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "val_individual_notetaking",
+      "group": "val_individual_notetaking",
+      "source": "rig",
+      "pose_json": "../output/validation_set_normal_work/Individual - NoteTaking.json",
+      "batch": "validation",
+      "action": "note_taking"
+    },
+    {
+      "name": "val_individual_pipe",
+      "group": "val_individual_pipe",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/Individual - Pipe.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          4.6,
+          6.6
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "val_individual_pipes",
+      "group": "val_individual_pipes",
+      "source": "rig",
+      "pose_json": "../output/validation_set_normal_work/Individual - Pipes.json",
+      "batch": "validation",
+      "action": "pipes"
+    },
+    {
+      "name": "val_individual_sidefall",
+      "group": "val_individual_sidefall",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/Individual - SideFall.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          5.0,
+          5.65
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "val_individual_slipback",
+      "group": "val_individual_slipback",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/Individual - SlipBack.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          6.3,
+          6.75
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "val_individual_staircase",
+      "group": "val_individual_staircase",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/Individual - Staircase.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          6.55,
+          7.4
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "val_individual_tripforward",
+      "group": "val_individual_tripforward",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/Individual - TripForward.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          6.4,
+          7.55
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "val_individual_twistedankle",
+      "group": "val_individual_twistedankle",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/Individual - TwistedAnkle.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          3.25,
+          4.1
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "val_individual_walking",
+      "group": "val_individual_walking",
+      "source": "rig",
+      "pose_json": "../output/validation_set_normal_work/Individual - Walking.json",
+      "batch": "validation",
+      "action": "walking"
+    },
+    {
+      "name": "val_largegroup_carrying",
+      "group": "val_largegroup_carrying",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/LargeGroup - Carrying.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          4.25,
+          5.5
+        ]
+      ],
+      "track_ids": [
+        3
+      ]
+    },
+    {
+      "name": "val_largegroup_drill",
+      "group": "val_largegroup_drill",
+      "source": "rig",
+      "pose_json": "../output/validation_set_normal_work/LargeGroup - Drill.json",
+      "batch": "validation",
+      "action": "drill"
+    },
+    {
+      "name": "val_largegroup_ladder",
+      "group": "val_largegroup_ladder",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/LargeGroup - Ladder.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          5.75,
+          6.45
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "val_largegroup_meeting",
+      "group": "val_largegroup_meeting",
+      "source": "rig",
+      "pose_json": "../output/validation_set_normal_work/LargeGroup - Meeting.json",
+      "batch": "validation",
+      "action": "meeting"
+    },
+    {
+      "name": "val_largegroup_quality",
+      "group": "val_largegroup_quality",
+      "source": "rig",
+      "pose_json": "../output/validation_set_normal_work/LargeGroup - Quality.json",
+      "batch": "validation",
+      "action": "quality"
+    },
+    {
+      "name": "val_largegroup_stumble",
+      "group": "val_largegroup_stumble",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/LargeGroup - Stumble.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          5.25,
+          5.85
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "val_smallgroup_checklist",
+      "group": "val_smallgroup_checklist",
+      "source": "rig",
+      "pose_json": "../output/validation_set_normal_work/SmallGroup - Checklist.json",
+      "batch": "validation",
+      "action": "checklist"
+    },
+    {
+      "name": "val_smallgroup_collision",
+      "group": "val_smallgroup_collision",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/SmallGroup - Collision.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          5.1,
+          6.75
+        ]
+      ],
+      "track_ids": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "name": "val_smallgroup_fainting",
+      "group": "val_smallgroup_fainting",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/SmallGroup - Fainting.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          4.7,
+          5.6
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "val_smallgroup_kneebuckle",
+      "group": "val_smallgroup_kneebuckle",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/Small Group - KneeBuckle.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          5.5,
+          6.5
+        ]
+      ],
+      "track_ids": [
+        3
+      ]
+    },
+    {
+      "name": "val_smallgroup_kneeling",
+      "group": "val_smallgroup_kneeling",
+      "source": "rig",
+      "pose_json": "../output/validation_set_normal_work/SmallGroup - Kneeling.json",
+      "batch": "validation",
+      "action": "kneeling"
+    },
+    {
+      "name": "val_smallgroup_obstacle",
+      "group": "val_smallgroup_obstacle",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/SmallGroup - Obstacle.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          7.2,
+          8.1
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "val_smallgroup_pipe",
+      "group": "val_smallgroup_pipe",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/SmallGroup - Pipe.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          5.6,
+          6.9
+        ]
+      ],
+      "track_ids": [
+        3
+      ]
+    },
+    {
+      "name": "val_smallgroup_runningintoeachother",
+      "group": "val_smallgroup_runningintoeachother",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/SmallGroup - RunningIntoEachOther.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          4.25,
+          5.25
+        ]
+      ],
+      "track_ids": [
+        1,
+        2
+      ]
+    },
+    {
+      "name": "val_smallgroup_slipforward",
+      "group": "val_smallgroup_slipforward",
+      "source": "rig",
+      "pose_json": "../output/validation_set_falls/SmallGroup - SlipForward.json",
+      "batch": "validation",
+      "falls_seconds": [
+        [
+          5.9,
+          7.4
+        ]
+      ],
+      "track_ids": [
+        1
+      ]
+    },
+    {
+      "name": "val_smallgroup_wiring",
+      "group": "val_smallgroup_wiring",
+      "source": "rig",
+      "pose_json": "../output/validation_set_normal_work/SmallGroup - Wiring.json",
+      "batch": "validation",
+      "action": "wiring"
+    }
+  ]
+}

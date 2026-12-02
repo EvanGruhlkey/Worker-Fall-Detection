@@ -1,0 +1,50 @@
+{
+  "rule": {
+    "threshold": 0.99,
+    "debounce": 5,
+    "min_drop": 0.0
+  },
+  "seeds": 2,
+  "alert": {
+    "recall": 0.6428571428571429,
+    "precision": 0.6923076923076923,
+    "f1": 0.6666666666666666,
+    "caught": 13.5,
+    "falls": 21,
+    "false_alerts": 6.0,
+    "late_alerts": 0.0,
+    "alerts": 19.5
+  },
+  "clip_accuracy": null,
+  "window": {
+    "recall": 0.707852193995381,
+    "precision": 0.7350119904076738,
+    "f1": 0.7211764705882352,
+    "accuracy": 0.9716133668702839,
+    "windows": 16698,
+    "fall_windows": 866,
+    "confusion": {
+      "tp": 613,
+      "fp": 221,
+      "fn": 253,
+      "tn": 15611
+    }
+  },
+  "auc": 0.9303614627958461,
+  "roc_source": "the report's example run (seed 0)",
+  "roc_run_window_at_threshold": {
+    "recall": 0.6166281755196305,
+    "precision": 0.8585209003215434,
+    "f1": 0.7177419354838709,
+    "accuracy": 0.9748472871002515,
+    "windows": 8349,
+    "fall_windows": 433,
+    "confusion": {
+      "tp": 267,
+      "fp": 44,
+      "fn": 166,
+      "tn": 7872
+    }
+  },
+  "non_fall_minutes": 5.790277777777778
+}
